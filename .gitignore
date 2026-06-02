@@ -1,0 +1,16 @@
+# Logs und Laufzeitdateien
+*.log
+logs/
+tmp/
+cache/
+
+# Lokale/separate Secrets nicht versionieren
+.env
+*.local.json
+secrets/
+
+# Große lokale Testdaten nicht automatisch versionieren
+data/
+*.csv
+*.xlsx
+*.parquet
