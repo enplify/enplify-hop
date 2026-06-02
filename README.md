@@ -2,11 +2,12 @@
 
 Apache Hop Projekt für ETL-/ELT-Prozesse.
 
-Aktueller Entwicklungsmodus:
-- Hop Server: hop-server
-- Hop Web: hop-web
-- Aktive Datenbanken:
-  - dev_enplify
-  - dev_enplify_api
+Aktuelle Entwicklungsdatenbanken:
+- dev_enplify
+- dev_enplify_api
+
+Apache Hop Dienste:
+- hop-web
+- hop-server
 
 Produktive Datenbanken werden zunächst nicht direkt verwendet.

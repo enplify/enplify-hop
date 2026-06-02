@@ -4,7 +4,7 @@ logs/
 tmp/
 cache/
 
-# Lokale/separate Secrets nicht versionieren
+# Secrets nicht versionieren
 .env
 *.local.json
 secrets/
